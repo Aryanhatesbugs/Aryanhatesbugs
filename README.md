@@ -1,13 +1,6 @@
 <div align="center">
  
-```
- ░█▀█░█▀▄░█░█░█▀█░█▀█░░░█▀▄░█▀█░█▀▀░█░█░█░█░█▀▀
- ░█▀█░█▀▄░░█░░█▀█░█░█░░░█▀▄░█▀█░█░█░█▄█░█▄█░█▀▀
- ░▀░▀░▀░▀░░▀░░▀░▀░▀░▀░░░▀▀░░▀░▀░▀▀▀░▀░▀░▀░▀░▀▀▀
-```
- 
-### `> Aryan Bagwe_`
-#### *// building intelligent systems, one prompt at a time*
+<img src="banner.svg" alt="> Aryan Bagwe_ // building intelligent systems, one prompt at a time" width="100%"/>
  
 ![Status](https://img.shields.io/badge/status-learning_in_public-ff00ff?style=for-the-badge)
 ![GenAI](https://img.shields.io/badge/focus-GenAI-00ffff?style=for-the-badge)
