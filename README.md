@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-field.svg" alt="Aryan Bagwe, production AI and generative systems" width="100%"/>
+<img src="banner-scene.svg" alt="Aryan Bagwe, production AI and generative systems" width="100%"/>
 
 ![Status](https://img.shields.io/badge/status-learning_in_public-ff00ff?style=for-the-badge)
 ![GenAI](https://img.shields.io/badge/focus-GenAI-00ffff?style=for-the-badge)
